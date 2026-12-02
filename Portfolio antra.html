@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORTFOLIO</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script src="js/bootstrap.bundle.js"></script>
+</head>
+
+<body>
+    <style>
+        .s1{
+            margin-top: 100px;
+        }
+        .blue {
+            
+            height:100vh;
+        }
+        
+        
+        .p1 {
+            padding: 5%;
+            height: 100vh;
+        }
+        .p2 {
+           
+            height: 100vh;
+            padding:5%;
+        }
+
+        .mar {
+            margin-left: 30px;
+        }
+
+        img {
+            border-radius: 50%;
+            width: 350px;
+            height: 55vh;
+            border: 5px solid green;
+            box-shadow: 0 4px 8px rgb(130, 229, 130), 0 6px 8px rgb(116, 223, 116), 0 8px 25px rgb(105, 221, 105);
+        }
+
+        a {
+            text-decoration: none;
+            margin-left: 50px;
+            color: white;
+        }
+
+        span {
+            color: green;
+        }
+
+        button {
+            background-color: green;
+            width: 150px;
+            font-weight: bold;
+            border-radius: 20px;
+            color: white;
+            border: 1px solid green;
+            padding: 5px;
+            font-size: 13px;
+        }
+
+        .space {
+            padding:70px ;
+        }
+
+        .card1 {
+            background-color: rgb(180, 198, 250);
+            text-align: center;
+            padding:10px;
+            margin:10px;
+            border-radius:20px;
+           
+        }
+        .card1:hover{
+            border:3px solid green;
+        }
+        .card2 {
+            background-color: white;
+            text-align: center;
+            border-radius:20px;
+            padding: 20px;
+            height:60vh;
+            width:70%;
+           box-shadow: 0 4px 8px gray, 0 6px 8px gray, 0 8px 25px gray;
+            
+        }
+         .card2:hover{
+            border:3px solid green;
+         }
+
+        .img2{
+            border-radius: 50%;
+            width: 140px;
+            height: 20vh;
+            border: 5px solid green;
+            box-shadow: 0 4px 8px rgb(130, 229, 130), 0 6px 8px rgb(116, 223, 116), 0 8px 25px rgb(105, 221, 105);
+        }
+        .n{
+            display:flex;
+            justify-content: space-evenly;
+        }
+        form{
+          margin-left: 240px;
+        }
+        .j1{
+            padding:30px;
+        }
+        input{
+            padding:15px;
+            border:4px solid green;
+            border-radius:15px;
+            width:400px;
+        }
+        input:focus
+        {
+        outline:none;
+        border-color:green;   
+        }
+        textarea{
+            padding:15px;
+            border:5px solid green;
+            border-radius:15px;
+            width:800px;
+            height:25vh;
+        }
+         .b{
+            background-color: aquamarine;
+            text-align: center;
+            font-weight: bold;
+            margin-top:20px;
+        }
+        .g{
+            margin-top:30px;
+            
+        }
+        .ii{
+           margin-left:41%;
+           margin-top:20px; 
+           }
+        i
+        {
+         font-size: 30px;
+         margin-right:15px;
+        }
+       .col{
+        padding:30px;
+        
+       }
+    </style>
+    <div class="container-fluid ">
+        <div class="row">
+            <div class="col-md-12" id="Home">
+                <nav class="navbar fixed-top navbar-dark bg-success">
+                    <div class="container-fluid">
+                        <a class="navbar-brand ">Antra Gupta</a>
+                        <form class="d-flex">
+                            <a href="#Home">Home</a>
+                            <a href="#About">About</a>
+                            <a href="#Services">Services</a>
+                            <a href="#Testimonial">Testimonial</a>
+                            <a href="#Contact">Contact</a>
+                        </form>
+                    </div>
+                </nav>
+            </div>
+        </div>
+        <div class="row p1 blue ">
+            <div class="col-md-5 s1">
+                <img src="images/p1.jpg" class="mar">
+            </div>
+            <div class="col-md-7 s1">
+                <h3><b>Hello, Myself</b></h3>
+                <h1><b>Antra Gupta</b></h1>
+                <h3><b>And I'am a <span>Frontend Developer</span></b></h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo soluta asperiores ipsum mollitia quam
+                    adipisci fugiat, veniam quidem odio temporibus est cupiditate nesciunt, aspernatur maiores quo earum
+                    ab quod accusantium.</p>
+                <button onclick="downloadCV()">Download CV</button>
+            </div>
+        </div>
+        <div class="row p1 blue" id="About">
+            <div class="col-md-7 s1">
+                <h1><b>About Me</b></h1>
+                <h3><b>And I'm a <span>Frontend Developer</span></b></h3>
+                <p id="moreText">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo soluta asperiores ipsum mollitia quam
+                    adipisci fugiat, veniam quidem odio temporibus est cupiditate nesciunt, aspernatur maiores quo earum
+                    ab quod accusantium.</p>
+                <button onclick="readMore()">Read more</button>
+            </div>
+            <div class="col-md-5 s1">
+                <img src="images/p1.jpg" class="mar">
+            </div>
+
+        </div>
+        <div class="row blue">
+                <h1 id="Services" class="space" align="center"><b>My<span>Services</span></b></h1>
+                <div class="col-md-4 col">
+                    <div class="card1">
+                        <i class="fa-brands fa-github"></i>
+                        <h3><b>Web Developement</b></h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis sapiente, ducimus rerum
+                            odio facilis at deserunt repellat illo. Temporibus totam quaerat assumenda porro animi,
+                            ipsum error tempore nemo nobis obcaecati.</p>
+                        <button onclick="showService('Web Development')">Read more</button>
+                    </div>
+                </div>
+                <div class="col-md-4 col">
+                    <div class="card1 ">
+                        <i class="fa-brands fa-facebook"></i>  <h3><b>UI/UX Design</b></h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis sapiente, ducimus rerum
+                            odio facilis at deserunt repellat illo. Temporibus totam quaerat assumenda porro animi,
+                            ipsum error tempore nemo nobis obcaecati.</p>
+                        <button onclick="showService('UI/UX Design')">Read more</button>
+                    </div>
+                </div>
+                <div class="col-md-4 col">
+                    <div class="card1">
+                        <i class="fa-brands fa-linkedin"></i>
+                        <h3><b>App Developement</b></h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis sapiente, ducimus rerum
+                            odio facilis at deserunt repellat illo. Temporibus totam quaerat assumenda porro animi,
+                            ipsum error tempore nemo nobis obcaecati.</p>
+                        <button onclick="showService('App Development')">Read more</button>
+                    </div>
+                </div>
+                </div>
+        <div class="row blue bg" id="Testimonial">
+            <h1 align="center" class="space"><b><span>Testimonials</span></b></h1>
+            <div class="col-md-4 n">
+                <div class="card2">
+                    <img src="images/ai2.jpg" class="img2" ><br><br>
+                    <h4>Marilyn</h4><br>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias fugit enim ullam pariatur ab
+                        expedita! Itaque est deserunt odio exercitationem.</p>
+                </div>
+            </div>
+            <div class="col-md-4 n">
+                <div class="card2">
+                    <img src="images/ai3.jpg" class="img2"><br><br>
+                    <h4>Leesa</h4><br>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias fugit enim ullam pariatur ab
+                        expedita! Itaque est deserunt odio exercitationem.</p>
+                </div>
+            </div>
+            <div class="col-md-4 n">
+                <div class="card2">
+                    <img src="images/ai4.jpg" class="img2"><br><br>
+                    <h4>Jessy</h4><br>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias fugit enim ullam pariatur ab
+                        expedita! Itaque est deserunt odio exercitationem.</p>
+                </div>
+            </div>
+        </div>
+        <div class="row p2" id="Contact">
+          <div class="col-md-12" >
+            <h1 align="center" class="j1"><b><span>Contact me</span></b></h1>
+            <form onsubmit="sendMessage(event)">
+                <table>
+                <tr>
+                <td>
+                <input type="text" id="name" placeholder="Full Name">
+                <input type="text" id="email" placeholder="Email Address">
+                </td>
+                </tr>
+                <tr>
+                <td>
+                    <input type="number"  id="phone" placeholder="Phone number">
+                    <input type="text"  id="subject" placeholder="Email subject">
+                </td>
+                </tr>
+                <tr>
+                    <td align="center">
+                        <textarea id="msg"></textarea>
+                    </td>
+                </tr>
+                
+                <tr>
+                <td colspan="2" align="center">
+                <button>Send Message</button>
+                </td>
+                </tr>
+            </table>
+            </form>
+          </div>  
+        <div class="col-md-12 b">
+          <table class="ii">
+            <tr>
+                <td><i class="fa-solid fa-camera"></i></td>
+                <td><i class="fa-solid fa-alarm-clock"></i></td>
+                <td><i class="fa-solid fa-face-smile"></i></td>
+                <td><i class="fa-solid fa-user"></i></td></tr>
+          </table> 
+            
+        <p class="g"> Antra Gupta - All Right Reserved</p>
+        </div>
+        </div>
+        
+    </div>
+    <!-- SIMPLE JAVASCRIPT - YAHI LAGAYA HAI -->
+<script>
+  // 1. Download CV Button
+  function downloadCV(){
+    alert("Thank you! for download my cv .");
+  }
+
+  // 2. Read More Button
+  function readMore(){
+    document.getElementById("moreText").innerHTML = "Hello! My name is Antra Gupta. I am from Kanpur. I am a Frontend Developer. I know HTML, CSS, JavaScript and Bootstrap. My goal is to become a Full Stack Developer.";
+  }
+
+  // 3. Services Button
+  function showService(serviceName){
+    alert("You clicked on " + serviceName + ". Thank you for your interest!");
+  }
+
+  // 4. Contact Form
+  function sendMessage(event){
+    event.preventDefault(); // Page reload rokne ke liye
+
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+
+    if(name == "" || email == ""){
+      alert("Please fill Name and Email");
+    } else {
+      alert("Thank you " + name + "! Your message has been sent.");
+      document.getElementById("name").value = "";
+      document.getElementById("email").value = "";
+      document.getElementById("phone").value = "";
+      document.getElementById("subject").value = "";
+      document.getElementById("msg").value = "";
+    }
+  }
+</script>
+</body>
+
+</html>
